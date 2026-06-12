@@ -1,0 +1,324 @@
+    1  sudo apt update
+    2  exit
+    3  sudo apt update
+    4  exit
+    5  lbs_release -a
+    6  lsb_release -a
+    7  sudo hostname set-hostname noble
+    8  sudo hostname set-hostname noble-pc
+    9  hostname
+   10  /etc/hostname
+   11  exit
+   12  sudo apt install deskflow
+   13  sudo apt update
+   14  sudo apt install flatpak
+   15  flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+   16  flatpak install flathub org.deskflow.deskflow
+   17  exit
+   18  cd ~/Downloads
+   19  ls -lh Anaconda3*.sh
+   20  exit
+   21  cd ~/anaconda
+   22  cd ~/Anaconda
+   23  ls -lh
+   24  chmod +x Anaconda3-2025.12-1-Linux-x86_64.sh
+   25  bash Anaconda3-2025.12-1-Linux-x86_64.sh
+   26  exit
+   27  conda --version
+   28  conda create -n data_analysis python=3.11 pandas numpy matplotlib seaborn scikit-learn jupyter -y
+   29  exit
+   30  sudo netstat -tulpn
+   31  conda deactivate
+   32  sudo netstat -tulpn
+   33  sudo ss -tulpn
+   34  sudo systemctl stop cups
+   35  sudo systemctl disable cups
+   36  sudo systemctl stop avahi-daemon
+   37  sudo systemctl disable avahi-daemon
+   38  sudo systemctl stop avahi-daemon.socket
+   39  sudo systemctl disable avahi-daemon.socket
+   40  sudo systemctl stop cups.socket
+   41  sudo systemctl disable cups.socket
+   42  sudo systemctl stop cups-browsed
+   43  sudo systemctl disable cups-browsed
+   44  sudo ss -tulpn
+   45  sudo ufw status verbose
+   46  ps aux | head -30
+   47  sudo ufw enable
+   48  sudo ufw default deny incoming
+   49  sudo ufw default allow outgoing
+   50  # Verify firewall status
+   51  sudo ufw status verbose
+   52  last | head -20
+   53  exit
+   54  conda install jupyter
+   55  jupyter notebook
+   56  exit
+   57  conda deactivate
+   58  sudo apt update
+   59  sudo apt install fwupd
+   60  sudo fwupdmgr refresh --force
+   61  sudo fwupdmgr get-updates
+   62  sudo apt autoremove
+   63  sudo apt install smartmontools
+   64  sudo nano /etc/smartd.conf
+   65  sudo systemctl restart smartmontools.service
+   66  sudo systemctl status smartmontools.service
+   67  sudo smartctl -a /dev/sda
+   68  exit
+   69  conda deactivate
+   70  sudo modprobe -r uvcvideo
+   71  amixer set Capture nocap
+   72  exit
+   73  conda config --set autoconda config --set auto_activate_base: false
+   74  conda config --set auto_activate_base: false
+   75  conda config --set auto_activate_base false
+   76  exit
+   77  [200~echo '127.0.0.1 tsyndicate.com' | sudo tee -a /etc/hosts
+   78  sudo apt update
+   79  sudo apt upgrade
+   80  sudo apt install clamav clamav-daemon
+   81  sudo freshclam
+   82  sudo systemctl status clamav-freshclam
+   83  freshclam --version
+   84  ls -l /var/lib/clamav/
+   85  sudo clamscan -r --bell -i ~/
+   86  exit
+   87  sudo freshclam
+   88  clamscan -r ~/
+   89  clamscan
+   90  exit
+   91  hostnamectl
+   92  sudo hostnamectl set-hostname hasleft-thebuilding
+   93  Gr00/M37h0D
+   94  exit
+   95  curl -fsSL https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
+   96  cat /etc/os-release
+   97  sudo apt update
+   98  sudo apt install curl -y
+   99  curl --version
+  100  curl -fsSL https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
+  101  source ~/.bashrc
+  102  nvm install 24
+  103  nvm use 24
+  104  nvm alias default 24
+  105  exit
+  106  cd ~
+  107  mkdir secure-chat-app
+  108  cd secure-chat-app
+  109  ls
+  110  touch index.html
+  111  touch chat.html
+  112  touch style.css
+  113  touch app.js
+  114  ls
+  115  code .
+  116  firefox index.html
+  117  firefox index.html
+  118  mkdir planner-app
+  119  cd planner-app
+  120  npm create vite@latest
+  121  sudo apt update
+  122  apt list --upgradable
+  123  passwd
+  124  /^gDD69
+  125  exit
+  126  passwd
+  127  snap list
+  128  ls -ld /lost+found
+  129  ls -al /var/log/installer
+  130  exit
+  131  gsettings get org.gnome.desktop.remote-desktop.rdp enable
+  132  gsettings get org.gnome.desktop.remote-desktop.vnc enable
+  133  sudo systemctl disable gnome-remote-desktop
+  134  sudo systemctl stop gnome-remote-desktop
+  135  exit
+  136  sudo ss -tulnp
+  137  ip a
+  138  sudo ufw status verbose
+  139  sudo ufw status numbered
+  140  w
+  141  last
+  142  lastb
+  143  sudo lastb
+  144  sudo cat /var/log/auth.log | grep sudo
+  145  systemctl list-units --type=service --state=running
+  146  cd your-project-folder
+  147  exiy
+  148  exit
+  149  -u
+  150  w
+  151  sudo ss -tunlp
+  152  last -a | head -n 20
+  153  lastb -a | head -n 20
+  154  sudo lastb -a 
+  155  |sudo -a | 
+  156  sudo lastb -a | head -n
+  157  sudo lastb -a | head -n 20
+  158  sudo lastb -a | head --n 20
+  159  head --help
+  160  sudo lastb -a | head -n --20
+  161  sudo lastb -a | head -n --10
+  162  sudo lastb -a | head -n -20
+  163  sudo lastb -a | head -n 20
+  164  exit
+  165  lsudo apt update
+  166  sudo apt update
+  167  apt list --upgradable
+  168  sudo apt upgrade -y
+  169  sudo apt autoremove && sudo apt autoclean
+  170  exit
+  171  sudo apt update
+  172  sudo apt full-upgrade
+  173  who
+  174  last
+  175  sudo lastb
+  176  ss -tulnp
+  177  systemctl list-units --type=service --state=running
+  178  who
+  179  last
+  180  ss tulpn
+  181  ss tulnpn
+  182  ss -tulpen
+  183  sudo ufw status verbose
+  184  ps -fp <PID>
+  185  sudo nmap -sT localhost
+  186  nmap <your-public-ip>
+  187  myip
+  188  curl ifconfig.me
+  189  exit
+  190  curl -s ifconfig.me
+  191  @j'$/1p$
+  192  exit
+  193  curl -s ifconfig.me
+  194  exit
+  195  who
+  196  last
+  197  ss -tulpen
+  198  exit
+  199  sudo apt update
+  200  sudo apt upgrade && apt autoremove
+  201  sudo apt update
+  202  sudo apt --fix-broken install
+  203  sudo dpkg --configure -a
+  204  sudo apt full-upgrade && sudo apt autoremove -y
+  205  sudo ss -tulpn
+  206  systemctl list-units --type-service --state-running
+  207  systemctl list-units --type-service --state=running
+  208  exit
+  209  sudo apt update
+  210  sudo apt upgrade -y && sudo apt autoremove -y
+  211  exit
+  212  sudo apt upgrade
+  213  sudo apt update
+  214  apt list --upgradeable
+  215  sudo apt upgrade && sudo apt autoremove
+  216  who
+  217  last -a
+  218  exit
+  219  sudo apt update
+  220  sudo apt upgrade -y && sudo apt autorempve
+  221  sudo apt autoremove
+  222  exit
+  223  sudo ss -tulpn
+  224  sudo netstat -tulpn
+  225  ip a
+  226  exit
+  227  sudo apt update
+  228  sudo ss -tulnp
+  229  exit
+  230  node -v
+  231  npm -v
+  232  exit
+  233  npm create vite@latest my-planner -- --template react
+  234  sudo apt update
+  235  exit
+  236  wget -O- https://updates.signal.org/desktop/apt/keys.asc | gpg --dearmor > signal-desktop-keyring.gpg
+  237  cat signal-desktop-keyring.gpg | sudo tee -a /usr/share/keyrings/signal-desktop-keyring.gpg > /dev/null
+  238  echo 'deb [arch=amd64 signed-by=/usr/share/keyrings/signal-desktop-keyring.gpg] https://updates.signal.org/desktop/apt xenial main' |sudo tee -a /etc/apt/sources.list.d/signal-xenial.list
+  239  sudo apt update && sudo apt install signal-desktop-beta
+  240  refresh
+  241  exit
+  242  sudo apt update
+  243  ubuntu-security-status
+  244  sudo apt install lynis
+  245  sudo lynis audit system
+  246  exit
+  247  passwd
+  248  exit
+  249  passwd
+  250  exit
+  251  lsblk
+  252  sudo cryptsetup luksChangeKey /dev/sda3
+  253  exit
+  254  passwd
+  255  Sudo apt update
+  256  sudo apt update
+  257  sudo apt install motion -y
+  258  ls /dev/video*
+  259  sudo nano /etc/motion/motion.conf
+  260  sudo systemctl enable motion
+  261  sudo systemctl start motion
+  262  sudo systemctl status motion
+  263  curl -FsSL https://tailscale.com/install.sh | sh
+  264  curl -fsSL https://tailscale.com/install.sh | sh
+  265  sudo tailscale up
+  266  sudo nano /etc/motion/motion.conf
+  267  sudo apt update
+  268  sudo apt install rclone -y
+  269  rclone config
+  270  sudo nano /etc/motion/motion.conf
+  271  sudo mkdir -p /var/lib/motion/.conf/rclone
+  272  sudo rm -rf /var/lib/motion/.conf
+  273  claude
+  274  claude doctor
+  275  grep -E "stream_port|webcontrol_port" /etc/motion/motion.conf
+  276  sudo mkdir -p /var/lib/motion/clips
+  277  sudo chown -R motion:motion /var/lib/motion/clips
+  278  sudo chmod 775 /var/lib/motion/clips
+  279  ls -la /var/lib/motion/.config/rclone/
+  280  sudo mkdir -p /var/lib/motion/clips
+  281  sudo chown -R motion:motion /var/lib/motion/clips
+  282  sudo chmod 775 /var/lib/motion/clips
+  283  sudo mkdir -p /var/lib/motion/.config/rclone
+  284  sudo cp /home/davis-d/.config/rclone/rclone.conf /var/lib/motion/.config/rclone
+  285  sudo chown -R motion:motion /var/lib/motion/.config
+  286  sudo nano /etc/motion/motion.conf
+  287  mkdir -p /home/davis-d/webcam_videos
+  288  sudo chown -R davis-d:motion /home/davis-d/webcam_videos
+  289  sudo chmod 775 /home/davis-d/webcam_videos
+  290  sudo systemctl restart motion
+  291  sudo mkdir -p /var/lib/motion/.config/rclone
+  292  sudo cp /home/davis-d/.config/rclone/rclone.conf /var/lib/motion/.config/rclone/
+  293  sudo chown -R motion:motion /var/lib/motion/.config
+  294  sudo systemctl restart motion
+  295  sudo systemctl enable motion
+  296  sudo systemctl start motion
+  297  udo systemctl status motion
+  298  sudo systemctl status motion
+  299  sudo nano /etc/motion/motion.conf
+  300  sudo nano +1 /etc/motion/motion.conf
+  301  sudo sed -i 's/^W$//g' /etc/motion/motion.conf
+  302  sudo systemctl start motion
+  303  sudo systemctl status motion
+  304  sudo tail -n 20 /var/log/motion/motion.log
+  305  sudo nano /etc/motion/motion.conf
+  306  sudo sed -i 's/daemon off/daemon on/g' /etc/motion/motion.conf
+  307  sudo systemctl start motion
+  308  sudo systemctl status motion
+  309  sudo sed -i 's/^Rename/# Rename/g' /etc/motion/motion.conf
+  310  sudo systemctl start motion
+  311  sudo systemctl status motion
+  312  sudo tail -n 15 /var/log/motion/motion.log
+  313  # 1. Automatically change the service type from simple to forking
+  314  sudo sed -i 's/Type=simple/Type=forking/g' /lib/systemd/system/motion.service
+  315  sudo systemctl daemon-reload
+  316  sudo systemctl start motion
+  317  sudo systemctl status motion
+  318  hostname -I
+  319  history
+  320  ip -br a
+  321  exit
+  322  sudo apt update
+  323  exit
+  324  history > terminal_notes.txt
